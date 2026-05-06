@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"> <!-- UTF-8 supports all characters to display text properly -->
+  <!--
+    width=device-wdith ensures web-page fits for all device types and intitial-scale=1.0 sets
+    the zoom to be standard.
+  -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Declan Prentice</title>
+  <!-- rel="stylesheet" shows the browser it's css, and href="style.css" connects it to my css file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>    
+    <nav> <!-- Tells browser it's navigation -->
+      <ul> <!-- Unordered list with bullet points (removed in css) -->
+        <!-- (li) is each item in the list and (a) is a clickable link -->
+        <li><a href="index.html">Declan Prentice</a></li>
+        <li><a href="https://instagram.com/declan_prentice_" target="_blank">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/in/declan-prentice-3319b3361" target="_blank">Linked In</a></li>
+        <li><a href="#my-work">Cool photos</a></li>
+        <li><a href="mailto:declanprentice@missionreadyhq.com" target="_blank">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="flex-container">
+      <img height="400px" width="300px" src="images/me.jpg" alt="Photo of me!">
+      <div class="text-container">
+        <h1>Hello!</h1>
+        <p>I'm Declan. I enjoy electronics, programming, sports, and taking photos which I will display.</p>
+        <a href="https://instagram.com/declan_prentice_" target="_blank" class="cta-button">Follow my Instagram</a>
+        <a href="#my-work" class="cta-button secondary">See my Photos!</a>
+      </div>
+    </div>
+  </header>
+
+  <section> <!-- For chunk of the web-page -->
+    <div class="flex-container"> <!-- flex-container puts text and image together -->
+      <div class="text-container">
+        <h2>What we can talk about...</h2>
+        <p>I love talking casually about any kind of sports, programming, electronics, and adventures I get up to. I'm also happy to hear about your interests.</p>
+      </div>
+      <img width="350px" src="images/photo-emoji.jpg" alt="">
+    </div>
+  </section>
+  
+  <section id="my-work">
+    <h2>Some cool photos</h2>
+    <!-- grid-container to make the images row and column sizes controlled -->
+    <div class="grid-container">
+      <!-- Each image has a different name img-1, ..., img-5, to control grid-area size -->
+      <img style="grid-area: img-1" src="images/me-1.jpg" alt="">
+      <img style="grid-area: img-2" src="images/me-2.jpg" alt="">
+      <img style="grid-area: img-3" src="images/me-3.jpg" alt="">
+      <img style="grid-area: img-4" src="images/me-4.jpg" alt="">
+      <img style="grid-area: img-5" src="images/me-5.jpg" alt="">
+    </div>
+    <a href="https://instagram.com/declan_prentice_" target="_blank" class="cta-button">More on my Instagram</a>
+  </section>
+
+  <section>
+    <h2>Questions about me</h2>
+    <!-- (details) creates a drop down box -->
+    <details>
+      <summary>Where am I from?</summary>
+      <p>I'm from Otaki, which is an hour inbetween Palmerston North and Wellington.</p>
+    </details>
+    <details>
+      <summary>How old am I?</summary>
+      <p>I am 20 years old.</p>
+    </details>
+    <details>
+      <summary>How can you contact me?</summary>
+      <p>Message me on Linkedin, Gmail, or through Instagram.</p>
+    </details>
+  </section>
+
+  <footer>
+    <a href="https://www.linkedin.com/in/declan-prentice-3319b3361" target="_blank">Linked In</a>
+    <a href="#my-work">Cool photos</a>
+    <a href="mailto:declanprentice@missionreadyhq.com" target="_blank">Contact</a>
+  </footer>
+
+</body>
+</html>
